@@ -1,0 +1,1 @@
+import"./ProductVideo.astro_astro_type_script_index_0_lang.Th1euega.js";const e=document.querySelector(".merge-demo button");e.addEventListener("click",()=>{const t=document.querySelector("#sample-note").classList.toggle("merged");e.setAttribute("aria-pressed",String(t)),e.querySelectorAll("span").forEach((r,o)=>{r.hidden=o!==Number(t)})});
